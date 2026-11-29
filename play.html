@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1413">
+  <meta name="description" content="Luxury moving-orb date reveal · 高級浪漫追球約會驚喜">
+  <title>Luxury Date Reveal｜高級浪漫約會驚喜 — Kevin ♡ Lò Dơn</title>
+  <style>
+    :root{
+      --bg:#0b1211; --panel:#121c1a; --gold:#d5b07b; --gold2:#f2d8ae; --line:rgba(225,191,135,.26);
+      --text:#efe4cf; --muted:#b0aa9b; --shadow:0 26px 80px rgba(0,0,0,.42);
+      --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+      --serif:Georgia,"Times New Roman",serif;
+    }
+    *,*::before,*::after{box-sizing:border-box}
+    html{min-width:320px}
+    body{margin:0;min-height:100vh;color:var(--text);font-family:var(--font);background:
+      radial-gradient(ellipse at 15% 15%,rgba(112,85,43,.12),transparent 34%),
+      radial-gradient(ellipse at 85% 8%,rgba(51,80,71,.18),transparent 28%),
+      radial-gradient(ellipse at 50% 115%,rgba(118,76,38,.12),transparent 38%),
+      linear-gradient(180deg,#09110f 0%,#0f1715 48%,#0a1110 100%);overflow-x:hidden}
+    button{font:inherit;cursor:pointer}
+    button:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+    .vi{color:inherit}.zh{color:#ceb07d}
+    .bg-lights{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+    .bg-lights::before,.bg-lights::after{content:"";position:absolute;border-radius:50%;filter:blur(48px);opacity:.28}
+    .bg-lights::before{width:320px;height:320px;background:rgba(219,172,103,.16);top:-120px;right:-80px}
+    .bg-lights::after{width:260px;height:260px;background:rgba(60,98,82,.2);left:-90px;bottom:10%}
+    .bg-lights span{position:absolute;color:rgba(244,221,174,.46);font-size:16px;animation:drift 6s ease-in-out infinite}
+    .bg-lights span:nth-child(1){top:10%;left:8%}.bg-lights span:nth-child(2){top:18%;right:10%;animation-delay:-1s}.bg-lights span:nth-child(3){top:54%;left:4%;animation-delay:-2s}.bg-lights span:nth-child(4){top:78%;right:8%;animation-delay:-3s}.bg-lights span:nth-child(5){top:84%;left:16%;animation-delay:-2.4s}.bg-lights span:nth-child(6){top:68%;right:26%;animation-delay:-1.5s}
+    @keyframes drift{50%{transform:translateY(-10px) scale(1.08)}}
+    .page{position:relative;z-index:1;width:min(1120px,calc(100% - 28px));margin:auto;padding:24px 0 44px}
+    .masthead{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:28px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand-icon{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#cfab72,#7b603b);color:#151d1b;font-weight:900;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+    .brand-copy strong{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase}
+    .brand-copy span{display:block;font-size:10px;letter-spacing:1.8px;color:var(--muted);text-transform:uppercase}
+    .header-pill{padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);font-size:11px;line-height:1.7;color:#d8cfbe;text-align:right;backdrop-filter:blur(8px)}
+    .hero{text-align:center;max-width:900px;margin:0 auto 28px}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);color:var(--gold2);font-size:11px;letter-spacing:1.2px;text-transform:uppercase}
+    .eyebrow::before,.eyebrow::after{content:"";width:18px;height:1px;background:var(--gold)}
+    h1{margin:18px 0 12px;font:500 clamp(32px,5.2vw,56px)/1.18 var(--serif);letter-spacing:-.8px;color:#f3e6cf}
+    h1 .gold{color:var(--gold)}
+    .hero-copy{margin:0 auto;font-size:14px;line-height:2;color:#c4bcaa;max-width:800px}
+    .how{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px auto 0}
+    .how-step{padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.03);font-size:12px;color:#d7cebc}
+    .how-arrow{color:var(--gold);font-size:17px;align-self:center}
+    .board{position:relative;background:linear-gradient(180deg,rgba(18,28,26,.92),rgba(13,21,19,.96));border:1px solid rgba(218,187,136,.34);border-radius:34px;padding:22px 18px 22px;box-shadow:var(--shadow);overflow:hidden}
+    .board::before{content:"";position:absolute;inset:12px;border:1px solid rgba(218,187,136,.12);border-radius:26px;pointer-events:none}
+    .board-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:0 8px 16px}.board-heading strong{font-size:15px;line-height:1.8;color:#e6dcc8}.board-count{padding:8px 13px;border-radius:999px;background:rgba(213,176,123,.12);border:1px solid rgba(213,176,123,.24);color:var(--gold2);font-size:12px;font-weight:700;white-space:nowrap}
+    .instruction{text-align:center;padding:0 10px 18px;color:#bcb3a2;font-size:13px;line-height:1.9}
+    .playfield-wrap{position:relative}.playfield{position:relative;height:470px;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,rgba(17,28,27,.98) 0%,rgba(14,20,21,.94) 100%);border:1px solid rgba(218,187,136,.22);box-shadow:inset 0 0 0 1px rgba(255,255,255,.02), inset 0 -60px 80px rgba(0,0,0,.24)}
+    .playfield::before{content:"";position:absolute;left:50%;top:12px;transform:translateX(-50%);width:72%;height:55%;background:radial-gradient(circle at 50% 0,rgba(249,221,166,.16),transparent 58%);pointer-events:none;filter:blur(6px)}
+    .playfield::after{content:"";position:absolute;left:50%;bottom:-38px;transform:translateX(-50%);width:86%;height:84px;background:radial-gradient(ellipse at center,rgba(0,0,0,.5),transparent 68%);pointer-events:none}
+    .arena-label{position:absolute;left:16px;top:14px;z-index:2;padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.04);font-size:11px;color:#d3cab9;line-height:1.6}
+    .cityline{position:absolute;left:0;right:0;bottom:0;height:138px;pointer-events:none;opacity:.9;background:linear-gradient(180deg,transparent 0 18%,rgba(8,12,13,.06) 19%),linear-gradient(to top,rgba(7,10,10,.92),rgba(9,15,16,.58));}
+    .cityline svg{position:absolute;inset:0;width:100%;height:100%}
+    .ball{position:absolute;width:78px;height:78px;border:none;background:none;padding:0;touch-action:manipulation;z-index:3}
+    .ball span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;position:relative;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.96) 0 12%, rgba(255,255,255,.25) 14%, transparent 28%),radial-gradient(circle at 50% 50%,rgba(255,228,180,.55) 0,rgba(218,173,104,.25) 36%,rgba(172,123,58,.92) 78%,rgba(88,60,26,.95) 100%);border:2px solid rgba(247,225,183,.72);color:#fff7e7;font-weight:800;font-size:19px;box-shadow:0 0 0 2px rgba(255,232,192,.08),0 0 24px rgba(220,171,93,.45),0 14px 22px rgba(0,0,0,.24);user-select:none;text-shadow:0 1px 2px rgba(67,41,7,.46)}
+    .ball span::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(242,216,174,.22)}
+    .ball small{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);font-size:9px;color:#bda57b;letter-spacing:1px;font-weight:700;white-space:nowrap;text-transform:uppercase}.ball.hit span{animation:flash .3s ease}
+    @keyframes flash{0%{transform:scale(1)}50%{transform:scale(1.15);box-shadow:0 0 34px rgba(245,207,144,.76),0 16px 26px rgba(0,0,0,.28)}100%{transform:scale(1)}}
+    .note-row{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:18px}.note-chip{padding:9px 13px;border-radius:999px;background:rgba(255,255,255,.03);border:1px solid rgba(218,187,136,.18);font-size:12px;color:#c8bfad}.foot{margin-top:18px;text-align:center;color:#a89f90;font-size:12px;line-height:1.9}
+    .overlay{position:fixed;inset:0;z-index:20;background:rgba(3,7,7,.72);backdrop-filter:blur(10px);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s}.overlay.visible{opacity:1;visibility:visible}
+    .dialog{position:relative;width:min(720px,100%);background:linear-gradient(180deg,#121d1b 0%,#0e1715 100%);border:1px solid rgba(216,184,129,.46);border-radius:34px;box-shadow:0 32px 90px rgba(0,0,0,.48);overflow:hidden}.dialog::before{content:"";position:absolute;inset:14px;border:1px solid rgba(216,184,129,.16);border-radius:26px;pointer-events:none}
+    .dialog-top{position:relative;height:240px;background:radial-gradient(circle at 70% 25%,rgba(244,210,150,.18),transparent 24%),linear-gradient(180deg,#203238 0%,#38484d 52%,#9c765a 100%)}.dialog-top::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,16,16,.76) 100%)}.dialog-top svg{position:absolute;inset:0;width:100%;height:100%}
+    .close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(8,14,14,.55);color:#fff;font-size:24px;z-index:3}
+    .dialog-badge{position:absolute;left:24px;top:22px;z-index:3;padding:9px 13px;border-radius:999px;border:1px solid rgba(242,216,174,.36);background:rgba(255,255,255,.05);font-size:11px;color:#f3dfba;line-height:1.7}
+    .dialog-body{padding:22px 24px 26px;text-align:center}.result-mini{font-size:11px;letter-spacing:2.1px;text-transform:uppercase;color:var(--gold2);line-height:1.8}.result-title{font:600 clamp(34px,5.5vw,58px)/1.12 var(--serif);margin:10px 0 7px;color:#f2e3c9;letter-spacing:.4px}.result-sub{font-size:19px;font-weight:800;letter-spacing:4px;color:var(--gold);line-height:1.8}.result-line{width:92px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:18px auto}.result-copy{font-size:14px;line-height:2;color:#c8c0af;margin:0 auto;max-width:590px}.result-copy strong{color:#f1e0c2}.result-copy + .result-copy{margin-top:10px}
+    .meeting-line{margin:16px auto 0;max-width:590px;padding:14px 16px;border:1px solid rgba(216,184,129,.2);border-radius:18px;background:rgba(255,255,255,.03);font-size:14px;line-height:1.9;color:#efe0c6}.meeting-line strong{color:var(--gold2)}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:20px}.primary,.secondary{border:none;border-radius:999px;padding:13px 20px;font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase}.primary{background:linear-gradient(90deg,#e5c08b,#b38449);color:#18211f;box-shadow:0 12px 26px rgba(213,176,123,.22)}.secondary{background:rgba(255,255,255,.04);border:1px solid rgba(218,187,136,.24);color:#e5dac6}
+    @media (max-width:760px){.page{width:min(100% - 12px,1120px)}.masthead{align-items:flex-start;flex-direction:column}.playfield{height:520px}.board{padding:18px 12px 18px}.board-heading{flex-direction:column;align-items:flex-start}.ball{width:70px;height:70px}.dialog-top{height:210px}.actions button{width:100%}.dialog-body{padding:18px 16px 20px}.result-sub{font-size:16px;letter-spacing:3px}.meeting-line{font-size:13px}}
+  </style>
+</head>
+<body>
+  <div class="bg-lights" aria-hidden="true"><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span><span>✦</span></div>
+  <div class="page">
+    <header class="masthead">
+      <div class="brand"><div class="brand-icon">K</div><div class="brand-copy"><strong>Luxury Date Reveal</strong><span>Kevin × Lò Dơn</span></div></div>
+      <div class="header-pill"><span class="vi">Chạm trúng quả cầu để mở bất ngờ dành riêng cho hai đứa mình</span><span class="zh">｜點中光球，揭曉屬於我們的驚喜</span></div>
+    </header>
+    <section class="hero">
+      <div class="eyebrow"><span class="vi">Romantic · Elegant · Four Destinations</span><span class="zh">｜浪漫・高級・四個地點</span></div>
+      <h1><span class="vi">Bây giờ chỉ còn <span class="gold">4 quả cầu ánh vàng</span></span><span class="zh">｜現在改成只有 <span class="gold">4 顆金色光球</span></span><br><span class="vi">Mỗi quả cầu sẽ mở ra <span class="gold">một địa điểm gặp nhau</span></span><span class="zh">｜每一顆球都會開出 <span class="gold">一個見面的地點</span></span></h1>
+      <p class="hero-copy"><span class="vi">Vợ hãy chạm thật nhanh để bắt được một quả cầu. Mỗi quả đều cất giấu một lời hẹn dành cho lần gặp nhau sắp tới của chúng ta.</span><span class="zh">｜老婆試著快點抓住其中一顆光球吧。每一顆球裡，都藏著屬於我們下次見面的約定。</span></p>
+      <div class="how"><div class="how-step"><span class="vi">Bước 1 · Đuổi theo quả cầu</span><span class="zh">｜第 1 步・追上光球</span></div><div class="how-arrow">→</div><div class="how-step"><span class="vi">Bước 2 · Chạm trúng để mở</span><span class="zh">｜第 2 步・點中開啟</span></div><div class="how-arrow">→</div><div class="how-step"><span class="vi">Bước 3 · Xem địa điểm</span><span class="zh">｜第 3 步・查看地點</span></div></div>
+    </section>
+    <section class="board">
+      <div class="board-heading"><strong><span class="vi">Sân chơi ánh vàng · Bắt trúng một quả để biết nơi hẹn hò</span><span class="zh">｜金色光球遊戲區・抓到一顆就知道約會地點</span></strong><span class="board-count"><span class="vi">4 quả cầu</span><span class="zh">｜4 顆光球</span></span></div>
+      <div class="instruction"><span class="vi">Chạm trúng một quả cầu để mở ra một địa điểm dành cho lần gặp nhau tiếp theo của chúng ta.</span><span class="zh">｜點中一顆光球，就會揭曉屬於我們下一次見面的地點。</span></div>
+      <div class="playfield-wrap"><div class="arena-label"><span class="vi">Bắt trúng 1 quả bất kỳ</span><span class="zh">｜抓到任一顆即可</span></div><div class="playfield" id="playfield" aria-label="Luxury moving orbs area"><div class="cityline" aria-hidden="true"><svg viewBox="0 0 1200 180" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0 130V85h24v12h22V48h18v49h16v-26h20v59h25V63h18V37h16v26h18v67h24V92h22V61h17v31h19V53h15V29h10v24h14v77h21V76h20v54h26V66h19V42h18v24h21v64h24V89h15V73h14v16h14v41h24V58h18V33h17v25h18v72h26V81h20V63h17v18h16v49h28V74h19V54h18v20h19v56h30V92h21V62h16v30h18V43h14V21h12v22h15v87h20V78h20v52h24V64h16V36h16v28h20v66h28V86h19V55h18v31h20v44h22V97h17V70h15v27h18v33h28V82h19V59h20v23h18v48h34v50H0z" fill="#152220"/><g fill="#d7b47b" opacity=".55"><rect x="45" y="68" width="4" height="8"/><rect x="56" y="68" width="4" height="8"/><rect x="45" y="82" width="4" height="8"/><rect x="56" y="82" width="4" height="8"/><rect x="199" y="55" width="4" height="8"/><rect x="210" y="55" width="4" height="8"/><rect x="199" y="69" width="4" height="8"/><rect x="397" y="64" width="4" height="8"/><rect x="408" y="64" width="4" height="8"/><rect x="650" y="71" width="4" height="8"/><rect x="661" y="71" width="4" height="8"/><rect x="816" y="61" width="4" height="8"/><rect x="827" y="61" width="4" height="8"/><rect x="1048" y="74" width="4" height="8"/><rect x="1059" y="74" width="4" height="8"/></g></svg></div></div></div>
+      <div class="note-row"><div class="note-chip"><span class="vi">4 quả cầu</span><span class="zh">｜4 顆光球</span></div><div class="note-chip"><span class="vi">Tốc độ nhanh</span><span class="zh">｜速度很快</span></div><div class="note-chip"><span class="vi">Bất ngờ bí mật</span><span class="zh">｜神秘驚喜</span></div></div>
+      <div class="foot"><span class="vi">Chạm trúng quả nào, bất ngờ ấy sẽ trở thành lời hẹn cho lần gặp nhau của chúng ta.</span><span class="zh">｜點中哪一顆，那份驚喜就會成為我們見面的約定。</span></div>
+    </section>
+  </div>
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <div class="dialog" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+      <div class="dialog-top">
+        <svg viewBox="0 0 900 300" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#172632"/><stop offset=".55" stop-color="#35484e"/><stop offset="1" stop-color="#9c765b"/></linearGradient><radialGradient id="glow"><stop stop-color="#e5c28f" stop-opacity=".38"/><stop offset="1" stop-color="#e5c28f" stop-opacity="0"/></radialGradient></defs><path d="M0 0h900v300H0z" fill="url(#sky)"/><circle cx="680" cy="82" r="120" fill="url(#glow)"/><circle cx="680" cy="82" r="24" fill="#ddc49c" opacity=".95"/><g fill="#233638"><path d="M0 205V140h38v28h32V95h20v73h24V76h25v129h31V116h20V74h20v42h24v89h36V86h16V56h12V36h8v20h12v30h15v119h30V132h22v73h29V104h19V77h21v27h21v101h28V125h18V98h16v27h20v80h28V86h16V58h13V41h9v17h12v28h15v119h22V129h22v76h30V116h19V88h21v28h20v89h27V145h18v-23h15v23h18v60z"/></g><g fill="#ddb377" opacity=".62"><rect x="53" y="109" width="4" height="10"/><rect x="65" y="109" width="4" height="10"/><rect x="53" y="124" width="4" height="10"/><rect x="65" y="124" width="4" height="10"/><rect x="250" y="92" width="4" height="10"/><rect x="262" y="92" width="4" height="10"/><rect x="520" y="106" width="4" height="10"/><rect x="532" y="106" width="4" height="10"/><rect x="753" y="126" width="4" height="10"/><rect x="765" y="126" width="4" height="10"/></g><path d="M0 226h900v74H0z" fill="#0b1616"/><g fill="none" stroke="#c9a775" stroke-width="2" opacity=".82"><path d="M18 205h864M18 204v30m864-30v30"/><path d="M42 206v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23m36-23v23" stroke-width="1" opacity=".44"/></g><g fill="#22302b"><ellipse cx="450" cy="235" rx="104" ry="10"/><path d="M442 235h16v65h-16z"/><path d="M349 226c-29 0-48 7-57 22v12h57v40h8v-58zM551 226c29 0 48 7 57 22v12h-57v40h-8v-58z"/><path d="M299 248v52h8v-52zm302 0v52h-8v-52z"/></g><path d="M450 216l14-34h-28z" fill="#dcc39c" opacity=".9"/><path d="M450 216v19" stroke="#dcc39c" stroke-width="3"/><path d="M435 235h30" stroke="#dcc39c" stroke-width="3"/></svg>
+        <button class="close" id="closeBtn" aria-label="Đóng｜關閉">×</button>
+        <div class="dialog-badge"><span class="vi">Vợ chạm trúng quả cầu số</span><span class="zh">｜老婆點中了第</span>&nbsp;<span id="ballNum">01</span>&nbsp;<span class="vi">rồi đó</span><span class="zh">｜顆光球</span></div>
+      </div>
+      <div class="dialog-body">
+        <div class="result-mini"><span class="vi">Điểm hẹn được mở ra</span><span class="zh">｜揭曉的見面地點</span></div>
+        <div class="result-title" id="resultTitle">勤美草悟聖誕村</div>
+        <div class="result-sub" id="resultSub"><span class="vi">Điểm hẹn dành cho chúng ta</span><span class="zh">｜屬於我們的見面地點</span></div>
+        <div class="result-line"></div>
+        <p class="result-copy"><strong><span class="vi">Đây là nơi chồng muốn cùng vợ đi trong lần gặp nhau sắp tới.</span><span class="zh">｜這是老公想和妳在下次見面時一起去的地方。</span></strong></p>
+        <p class="result-copy"><span class="vi" id="resultDescVi">Địa điểm được mở ra là: 勤美草悟聖誕村.</span><span class="zh" id="resultDescZh">｜揭曉的地點是：勤美草悟聖誕村。</span></p>
+        <div class="meeting-line"><strong><span class="vi">Khi quả cầu được mở ra xong, cũng là lúc chúng ta gặp nhau.</span><span class="zh">｜當球抽完的時候，就是我們見面的時候。</span></strong></div>
+        <div class="actions"><button class="primary" id="againBtn"><span class="vi">Chơi lại lần nữa</span><span class="zh">｜再玩一次</span></button><button class="secondary" id="doneBtn"><span class="vi">Đóng lại</span><span class="zh">｜關閉</span></button></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (()=>{
+      const field=document.getElementById('playfield');
+      const overlay=document.getElementById('overlay');
+      const ballNum=document.getElementById('ballNum');
+      const resultTitle=document.getElementById('resultTitle');
+      const resultDescVi=document.getElementById('resultDescVi');
+      const resultDescZh=document.getElementById('resultDescZh');
+      const againBtn=document.getElementById('againBtn');
+      const doneBtn=document.getElementById('doneBtn');
+      const closeBtn=document.getElementById('closeBtn');
+      const locations=[
+        {name:'勤美草悟聖誕村'},
+        {name:'貓咖商店'},
+        {name:'紙箱王'},
+        {name:'東勢林場日落觀景台'}
+      ];
+      const balls=[]; let paused=false;
+      function createBalls(){
+        field.querySelectorAll('.ball').forEach(el=>el.remove());
+        balls.length=0;
+        const mobile=window.innerWidth<=760;
+        const size=mobile?70:78;
+        const width=field.clientWidth; const height=field.clientHeight;
+        for(let i=0;i<locations.length;i++){
+          const btn=document.createElement('button'); btn.type='button'; btn.className='ball';
+          btn.setAttribute('aria-label',`Quả cầu số ${i+1}｜第 ${i+1} 顆光球`);
+          btn.style.width=size+'px'; btn.style.height=size+'px';
+          btn.innerHTML=`<span>${String(i+1).padStart(2,'0')}</span><small>tap</small>`;
+          let x=22+Math.random()*(width-size-44); let y=24+Math.random()*(height-size-74);
+          let vx=(Math.random()<0.5?-1:1)*(mobile?(4.2+Math.random()*1.3):(5.1+Math.random()*1.7));
+          let vy=(Math.random()<0.5?-1:1)*(mobile?(3.8+Math.random()*1.2):(4.8+Math.random()*1.8));
+          const ball={id:i+1,el:btn,x,y,vx,vy,size,location:locations[i]};
+          btn.addEventListener('click',()=>openResult(ball));
+          field.appendChild(btn); balls.push(ball); positionBall(ball);
+        }
+      }
+      function positionBall(ball){ ball.el.style.transform=`translate(${ball.x}px,${ball.y}px)`; }
+      function animate(){
+        if(!paused){
+          const width=field.clientWidth, height=field.clientHeight;
+          for(const ball of balls){
+            ball.x += ball.vx; ball.y += ball.vy;
+            if(ball.x<=0){ball.x=0;ball.vx*=-1}
+            if(ball.x>=width-ball.size){ball.x=width-ball.size;ball.vx*=-1}
+            if(ball.y<=0){ball.y=0;ball.vy*=-1}
+            if(ball.y>=height-ball.size-8){ball.y=height-ball.size-8;ball.vy*=-1}
+            positionBall(ball);
+          }
+        }
+        requestAnimationFrame(animate);
+      }
+      function openResult(ball){
+        paused=true; ball.el.classList.add('hit');
+        ballNum.textContent=String(ball.id).padStart(2,'0');
+        resultTitle.textContent=ball.location.name;
+        resultDescVi.textContent=`Địa điểm được mở ra là: ${ball.location.name}.`;
+        resultDescZh.textContent=`｜揭曉的地點是：${ball.location.name}。`;
+        overlay.classList.add('visible'); overlay.setAttribute('aria-hidden','false'); document.body.style.overflow='hidden';
+        setTimeout(()=>ball.el.classList.remove('hit'),300);
+      }
+      function closeResult(){ overlay.classList.remove('visible'); overlay.setAttribute('aria-hidden','true'); document.body.style.overflow=''; paused=false; }
+      againBtn.addEventListener('click',closeResult); doneBtn.addEventListener('click',closeResult); closeBtn.addEventListener('click',closeResult);
+      overlay.addEventListener('click',e=>{if(e.target===overlay)closeResult()});
+      document.addEventListener('keydown',e=>{if(e.key==='Escape'&&overlay.classList.contains('visible'))closeResult()});
+      window.addEventListener('resize',createBalls);
+      createBalls(); animate();
+    })();
+  </script>
+</body>
+</html>
