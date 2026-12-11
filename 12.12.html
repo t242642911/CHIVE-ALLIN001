@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="vi" data-lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbf1ef">
+<meta name="description" content="Lời hẹn bí mật dưới ánh trăng, dành riêng cho Lò Dơn.">
+<title>月夜の恋便り ♡ Lò Dơn</title>
+<style>
+:root{--ink:#40374d;--muted:#8c8192;--rose:#b87d9c;--rose-dark:#985f83;--line:#eadce3;--ivory:#fffdfa;--cream:#fdf4f3;--gold:#c8ad7b;--serif:Georgia,"Noto Serif TC","Songti TC",serif;--sans:-apple-system,BlinkMacSystemFont,"Noto Sans TC","PingFang TC","Microsoft JhengHei","Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-width:320px;color:var(--ink);font-family:var(--sans);background:radial-gradient(ellipse at 8% 9%,#fff0f2 0,transparent 44%),radial-gradient(ellipse at 91% 17%,#eeeafa 0,transparent 44%),linear-gradient(180deg,#fffdf9 0%,#fff5f3 60%,#fffdfb 100%);min-height:100vh}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid #a474a3;outline-offset:3px}
+.hidden{display:none!important}
+.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.petal{position:absolute;top:-20px;width:12px;height:9px;border-radius:100% 5% 100% 25%;background:linear-gradient(135deg,#fff,#e7b4ce);opacity:.45;left:var(--left);animation:fall var(--dur) linear infinite;animation-delay:var(--delay)}
+@keyframes fall{from{transform:translateY(-10vh) rotate(0deg);opacity:0}12%{opacity:.55}to{transform:translate(55px,115vh) rotate(400deg);opacity:0}}
+.page{position:relative;z-index:1;width:min(1020px,calc(100% - 28px));margin:0 auto;padding-bottom:26px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:20px 4px;border-bottom:1px solid #eadce4}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-mark{display:grid;place-items:center;width:42px;height:42px;border:1px solid #dfbdcf;border-radius:50%;color:#ad7497;background:#fff9fb;font:22px var(--serif)}
+.brand-name{font:500 18px var(--serif);letter-spacing:1px}
+.brand-sub{font-size:10px;letter-spacing:1.4px;color:#ae95a5;margin-top:3px}
+.lang-toggle{display:flex;gap:3px;border:1px solid #e4cbd7;background:#fff9fa;border-radius:999px;padding:4px;box-shadow:0 7px 22px #ae7c9a17}
+.lang-toggle button{border:0;background:transparent;padding:8px 13px;border-radius:999px;color:#957f90;font-size:12px;font-weight:650;min-width:60px;transition:background .18s,color .18s}
+.lang-toggle button.active{color:white;background:linear-gradient(110deg,#b780a3,#c29ab5);box-shadow:0 2px 9px #aa7a992e}
+.hero{display:grid;grid-template-columns:1.16fr .84fr;align-items:center;gap:28px;margin:32px 6px 30px}
+.hero-kicker{font-size:11px;letter-spacing:3px;color:#b17f98;font-weight:700}
+h1{font:500 clamp(38px,5.2vw,59px)/1.2 var(--serif);letter-spacing:-.7px;margin:15px 0;color:#514158;max-width:550px}
+h1 em{font-style:normal;color:#b37b9d}
+.hero-copy{font-size:14px;color:#7c7387;line-height:2;max-width:520px;margin:16px 0 0}
+.date-note{display:inline-flex;align-items:center;gap:10px;margin-top:19px;padding:10px 16px;border:1px solid #e9d5df;border-radius:999px;background:#fffbfbed;color:#94798d;font-size:12px}
+.date-note strong{color:#a87592;font-size:13px}
+.portrait{height:245px;position:relative;overflow:hidden;border-radius:150px 150px 20px 20px;border:6px solid #fffaf9;background:linear-gradient(155deg,#353757,#636188 55%,#b9a0b4);box-shadow:0 0 0 1px #ead6df,0 16px 34px #b59bb135}
+.portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,#24253d44);pointer-events:none}
+.portrait svg{position:absolute;inset:0;width:100%;height:100%}
+.portrait .moon{position:absolute;top:14%;right:15%;width:85px;height:85px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#fffdf4,#fff2ce);box-shadow:0 0 34px #fff3d875}
+.main{background:#fffefbf0;border:1px solid #eadce3;border-radius:24px;box-shadow:0 17px 50px #97728e1c;padding:25px 28px 31px}
+.game-head{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.game-overline{font-size:10px;color:#bb879e;letter-spacing:2px;font-weight:700}
+.game-title{margin:6px 0 0;font:500 clamp(24px,3.6vw,33px)/1.3 var(--serif)}
+.replay{border:1px solid #ebd4df;background:#fffafc;color:#a07691;padding:9px 14px;border-radius:999px;font-size:11px;white-space:nowrap}
+.steps{display:flex;justify-content:center;align-items:center;gap:0;margin:23px 0 22px}
+.step{flex:1;max-width:170px;display:flex;align-items:center;justify-content:center;gap:7px;color:#aa9ba7;font-size:11px}
+.step:not(:last-child){border-right:1px solid #ebdfe5}
+.step-n{display:grid;place-items:center;width:25px;height:25px;border:1px solid #e4d8df;border-radius:50%;background:white;color:#a0909e;font-size:11px}
+.step.active{color:#9d6687;font-weight:700}.step.active .step-n{background:#b889a9;color:white;border-color:#b889a9}
+.step.done .step-n{background:#e8dbe9;border-color:#e8dbe9;color:#8f7094}
+.section{text-align:center;animation:rise .32s ease both}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.section-title{font:500 clamp(24px,3.7vw,32px)/1.3 var(--serif);margin:8px 0 8px}
+.section-subtitle{font-size:12px;line-height:1.85;color:#898091;margin:0 auto 21px;max-width:550px}
+.companions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:790px;margin:0 auto}
+.companion{position:relative;min-width:0;padding:18px 12px 17px;border:1px solid #ebdbe1;border-radius:20px;background:linear-gradient(170deg,#fffdfb,#fff7f8);color:#66566e;text-align:center;transition:transform .22s,border-color .22s,box-shadow .22s}
+.companion:hover{transform:translateY(-3px);border-color:#d9b2c7}
+.companion.active{border-color:#b987a7;box-shadow:0 10px 26px #bc86a52a;transform:translateY(-3px)}
+.companion.active:after{content:'✓';position:absolute;top:10px;right:10px;border-radius:50%;background:#b989a9;color:white;width:22px;height:22px;font-size:11px;display:grid;place-items:center}
+.companion-art{display:grid;place-items:center;width:96px;height:96px;margin:0 auto 12px;border-radius:50%;background:radial-gradient(circle at 25% 20%,white,#f2e5ed);border:1px solid #eee0e8}
+.companion:nth-child(2) .companion-art{background:radial-gradient(circle at 25% 20%,white,#f7e9df)}
+.companion:nth-child(3) .companion-art{background:radial-gradient(circle at 25% 20%,white,#ece8f5)}
+.companion-art svg{width:78px;height:78px}
+.companion-name{font:500 18px/1.35 var(--serif)}
+.companion-note{color:#a68c9d;font-size:11px;line-height:1.7;margin-top:7px}
+.game-note{min-height:20px;margin:17px 0 0;color:#a0809a;font-size:12px;line-height:1.8}
+.action{display:block;margin:18px auto 0;padding:13px 28px;border:0;border-radius:999px;background:linear-gradient(110deg,#b886a6,#c9a3b9 65%,#d0b38b);box-shadow:0 9px 19px #ab7e9b28;color:white;font-size:13px;font-weight:700;min-width:188px;transition:transform .2s}
+.action:hover:not(:disabled){transform:translateY(-2px)}.action:disabled{opacity:.45;box-shadow:none;cursor:not-allowed}
+.garden{position:relative;width:min(610px,100%);height:280px;margin:0 auto;border-radius:20px;overflow:hidden;background:radial-gradient(circle at 50% 55%,#5f6488,#424a73 55%,#292b48);border:1px solid #ded6e5}
+.garden:before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle at 10% 21%,#fff8 0 1px,transparent 2px),radial-gradient(circle at 75% 17%,#fff9 0 1px,transparent 2px),radial-gradient(circle at 33% 83%,#fff8 0 1px,transparent 2px);background-size:120px 110px}
+.garden-moon{position:absolute;top:17px;right:20%;width:64px;height:64px;background:#fff9dd;border-radius:50%;box-shadow:0 0 30px #fff6d677}
+.garden-hill{position:absolute;width:110%;height:110px;bottom:-63px;left:-5%;background:#30364e;border-radius:50%}
+.star{position:absolute;z-index:2;left:var(--x);top:var(--y);transform:translate(-50%,-50%);width:72px;height:72px;border:0;border-radius:50%;background:radial-gradient(circle,#fff9de66 15%,transparent 67%);color:#fff2b9;text-shadow:0 0 14px #fff7b9;font-size:40px;animation:shimmer 2.2s ease-in-out infinite}
+.star:nth-of-type(2){animation-delay:-.5s}.star:nth-of-type(3){animation-delay:-1.1s}
+.star.found{opacity:0;pointer-events:none;transition:opacity .24s}
+@keyframes shimmer{50%{filter:brightness(1.35)}}
+.star-progress{margin-top:14px;color:#aa829a;font-size:12px}
+.letters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:24px auto 0;max-width:780px}
+.letter{position:relative;min-width:0;border:1px solid #e8d3de;border-radius:18px;background:linear-gradient(#fffdfb,#fff5f7);padding:14px 10px 15px;overflow:hidden;transition:transform .24s,box-shadow .24s,border .24s}
+.letter:hover:not(:disabled){transform:translateY(-3px)}
+.letter.selected{border-color:#be87aa;box-shadow:0 12px 24px #b47c9b2a;transform:translateY(-3px)}
+.letter.open .flap{transform:rotateX(170deg)}.letter.open .seal{opacity:0}
+.letter.locked{opacity:.67;filter:saturate(.57)}
+.letter-caption{display:block;font-size:12px;color:#9a7d91;margin-top:6px}
+.envelope{position:relative;width:min(135px,100%);height:105px;margin:8px auto 0;filter:drop-shadow(0 6px 8px #b895a530)}
+.env-back{position:absolute;left:4px;right:4px;top:8px;bottom:9px;background:#efcfdd;border-radius:6px}
+.flap{position:absolute;left:4px;right:4px;top:8px;height:65px;clip-path:polygon(0 0,100% 0,50% 88%);background:linear-gradient(#fff4f0,#f1d9e4);transform-origin:top;transition:transform .55s;z-index:2}
+.env-front{position:absolute;left:4px;right:4px;bottom:9px;height:74px;clip-path:polygon(0 0,50% 50%,100% 0,100% 100%,0 100%);background:linear-gradient(125deg,#fff8f2,#f1dae4);z-index:3}
+.seal{position:absolute;top:46px;left:50%;transform:translateX(-50%);width:33px;height:33px;border-radius:50%;display:grid;place-items:center;color:white;background:linear-gradient(145deg,#d6a49f,#aa7298);z-index:4;box-shadow:0 2px 8px #ad819e56}
+.chain-wrap{display:none;position:absolute;inset:0;align-items:center;justify-content:center;background:#39324836;z-index:8}
+.letter.locked .chain-wrap{display:flex}
+.chain{position:absolute;width:140%;height:10px;border-radius:9px;border:1px solid #c7ad79;background:repeating-linear-gradient(90deg,#aa916e 0 8px,#f2dbab 8px 14px,#9e8560 14px 18px);box-shadow:0 2px 5px #221b2744}
+.chain.one{transform:rotate(35deg)}.chain.two{transform:rotate(-35deg)}
+.lock{z-index:2;font-size:30px;filter:drop-shadow(0 2px 3px #0004)}
+.seal-action{max-width:390px;margin:21px auto 0;padding:17px;border:1px solid #ead7e0;background:#fff7f9;border-radius:17px}
+.seal-copy{font-size:12px;color:#866b81;margin:0 0 12px}
+.hold{width:min(270px,100%);padding:14px 18px;border:0;border-radius:999px;position:relative;isolation:isolate;overflow:hidden;background:#ebd8e4;color:#795874;font-size:13px;font-weight:700;touch-action:none;user-select:none}
+.hold:before{content:'';position:absolute;inset:0 auto 0 0;width:calc(var(--fill,0)*1%);background:linear-gradient(100deg,#eac1d6,#c9a4bd);z-index:-1}
+.hold.complete{background:#b98aac;color:white}
+.finished{padding:20px 0 8px;text-align:center}.finished-icon{font-size:37px}.finished-name{margin:11px 0 0;font:500 27px/1.4 var(--serif);color:#986c8d}.finished-sub{font-size:12px;color:#9c8a9b;margin:8px 0 0}
+.footer{text-align:center;color:#b7a0ae;font-size:10px;letter-spacing:1px;padding:22px 0 7px}
+.overlay{position:fixed;inset:0;z-index:20;display:none;align-items:center;justify-content:center;padding:16px;background:#27243bc9;backdrop-filter:blur(9px)}.overlay.visible{display:flex}
+.result{position:relative;width:min(560px,100%);max-height:calc(100dvh - 24px);overflow-y:auto;border:1px solid #ead9e0;border-radius:25px;background:linear-gradient(180deg,#fffdf9,#fff4f5);box-shadow:0 25px 85px #100e264f;text-align:center;padding:18px 20px 23px;animation:rise .4s ease both}
+.dialog-toolbar{display:flex;justify-content:flex-end;margin:0 0 9px}.dialog-toolbar .lang-toggle button{padding:7px 10px;min-width:50px;font-size:11px}.result-art{height:155px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,#66618a,#d2a8b5);position:relative;overflow:hidden}
+.result-art:before{content:"";position:absolute;width:115px;height:115px;border-radius:50%;border:1px solid #fff6cb77;box-shadow:0 0 0 21px #fff3de15,0 0 0 44px #fff3de0c}
+.result-art span{position:relative;z-index:1;font-size:56px;filter:drop-shadow(0 8px 8px #241f3450)}
+.result-kicker{font-size:10px;letter-spacing:2px;color:#b3829d;font-weight:700;margin-top:22px}
+.result-title{font:500 clamp(25px,4.5vw,35px)/1.3 var(--serif);color:#775a78;margin:11px 0}
+.result-description{font-size:13px;line-height:2;color:#847587;margin:10px auto 0;max-width:460px}
+.result-line{height:1px;margin:20px auto;width:68%;background:linear-gradient(90deg,transparent,#dbb7c9,transparent)}
+.result-love{font-size:14px;line-height:1.95;font-family:var(--serif);color:#8a6480;max-width:475px;margin:0 auto}
+.result-sign{font:italic 18px var(--serif);color:#b5839e;margin:16px auto}
+.result-close{padding:11px 23px;border:1px solid #e9d6df;background:white;border-radius:999px;color:#946b85;font-size:12px}
+@media(max-width:740px){.hero{grid-template-columns:1fr;gap:19px;margin:24px 3px}.hero-text{text-align:center}.hero-copy{margin-left:auto;margin-right:auto}.portrait{height:184px;width:min(330px,100%);margin:auto}.main{padding:22px 16px}.companions{gap:9px}}
+@media(max-width:480px){.page{width:calc(100% - 18px)}.header{padding:13px 0}.brand-name{font-size:16px}.brand-sub{font-size:9px}.brand-mark{width:38px;height:38px}.lang-toggle button{padding:8px 10px;min-width:55px;font-size:11px}.hero{margin:20px 3px 24px}.hero-kicker{font-size:10px;letter-spacing:2px}h1{font-size:37px}.hero-copy{font-size:12px;line-height:1.85}.portrait{height:152px;width:min(290px,100%)}.main{padding:18px 11px 22px;border-radius:21px}.game-head{align-items:flex-start}.game-title{font-size:23px}.replay{padding:8px 10px}.steps{margin:19px 0 20px}.step{gap:5px;font-size:10px}.step-n{width:23px;height:23px}.section-title{font-size:24px}.section-subtitle{font-size:11px}.companions{gap:6px}.companion{padding:13px 5px 14px;border-radius:15px}.companion-art{width:65px;height:65px;margin-bottom:9px}.companion-art svg{width:55px;height:55px}.companion-name{font-size:13px}.companion-note{font-size:10px}.letters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.garden{height:245px}.result{padding:13px}.result-art{height:125px}.result-love{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<div class="page">
+  <header class="header">
+    <div class="brand"><div class="brand-mark">恋</div><div><div class="brand-name">月夜の恋便り</div><div class="brand-sub">KEVIN ♡ LÒ DƠN</div></div></div>
+    <div class="lang-toggle" role="group" aria-label="Language｜語言"><button type="button" data-lang-switch="vi" class="active" aria-pressed="true">Tiếng Việt</button><button type="button" data-lang-switch="zh" aria-pressed="false">繁體中文</button></div>
+  </header>
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-kicker">♡　KEVIN × LÒ DƠN</div>
+      <h1 data-t="heroTitle">Một cuộc hẹn<br>dưới ánh trăng</h1>
+      <p class="hero-copy" data-t="heroCopy">Chồng đã giấu một nơi hẹn hò cho tuần sau. Vợ muốn tự tay mở ra không?</p>
+      <div class="date-note">✦ <span data-t="nextWeekLabel">Tuần sau</span><strong id="nextWeek"></strong></div>
+    </div>
+    <div class="portrait" aria-hidden="true"><div class="moon"></div><svg aria-hidden="true" preserveaspectratio="xMidYMid slice" viewbox="0 0 460 450" xmlns="http://www.w3.org/2000/svg">
+<defs><lineargradient id="pHill" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#646381"></stop><stop offset="1" stop-color="#252c4c"></stop></lineargradient></defs>
+<g fill="#fef4d4" opacity=".82"><circle cx="66" cy="67" r="2"></circle><circle cx="151" cy="95" r="2.4"></circle><circle cx="178" cy="37" r="1.5"></circle><circle cx="363" cy="177" r="2"></circle><circle cx="309" cy="216" r="1.6"></circle><path d="M120 169l3 8 9 3-9 3-3 8-3-8-9-3 9-3z" opacity=".7"></path><path d="M378 66l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"></path></g>
+<path d="M-20 349Q115 277 238 345Q349 286 480 338V470H-20Z" fill="#3f456c"></path><path d="M-10 391Q113 336 205 388Q333 334 475 381V480H-10Z" fill="url(#pHill)"></path>
+<!-- Quiet girl seen from behind, intentionally stylized instead of a likeness -->
+<path d="M217 335Q203 319 199 290Q190 255 197 226Q206 202 232 197Q252 196 262 225Q277 262 264 297Q256 322 271 345Z" fill="#252a47"></path>
+<ellipse cx="233" cy="243" fill="#edd4c6" rx="28" ry="38"></ellipse><path d="M200 252Q198 209 221 200Q242 190 261 213Q271 225 264 260Q253 251 247 222Q235 234 207 231Z" fill="#252a47"></path>
+<path d="M229 285Q207 295 195 320Q188 350 175 450H287Q278 356 270 321Q259 299 239 288Z" fill="#c5a9bb"></path>
+<path d="M221 286Q231 299 240 286L248 318L230 328L211 315Z" fill="#e6c9d0"></path><path d="M230 327V450" opacity=".5" stroke="#a78da5"></path>
+<!-- cat with pointed ears -->
+<path d="M73 379Q65 358 76 346L70 321L89 332Q102 328 112 333L132 321L127 349Q143 364 133 382Q129 404 107 411Q83 410 73 379Z" fill="#252a45"></path><path d="M90 366l4 2m21-2-4 2" stroke="#fff7df" stroke-linecap="round" stroke-width="3"></path><path d="M96 381q8 7 16 0" fill="none" stroke="#fff7df" stroke-width="2"></path>
+<!-- dachshund silhouette -->
+<path d="M350 386Q340 370 353 362L357 342Q360 332 371 334L385 344Q397 334 413 340L429 350L429 366L420 373L418 408H405L399 380L381 382L375 408H361L364 378Z" fill="#282d49"></path><path d="M352 360Q340 352 337 338Q334 326 342 324L355 338Z" fill="#282d49"></path>
+<path d="M-5 442H465" opacity=".3" stroke="#9b8caa" stroke-width="6"></path><g fill="none" opacity=".55" stroke="#f0d8e3"><path d="M24 450Q38 418 54 431M305 450Q315 423 330 428"></path></g>
+</svg></div>
+  </section>
+  <main class="main" id="mainCard">
+    <div class="game-head"><div><div class="game-overline" data-t="adventure">A LITTLE LOVE STORY</div><h2 id="chapterHeading"></h2></div><button type="button" class="replay" id="reset" data-t="restart">↻ Chơi lại</button></div>
+    <div class="steps" aria-label="遊戲進度">
+      <div class="step active" data-step="1"><span class="step-n">1</span><span data-t="step1">Bạn đồng hành</span></div>
+      <div class="step" data-step="2"><span class="step-n">2</span><span data-t="step2">Ánh sao</span></div>
+      <div class="step" data-step="3"><span class="step-n">3</span><span data-t="step3">Thư tình</span></div>
+    </div>
+    <section class="section" id="chapter1">
+      <h3 class="section-title" data-t="chooseFriend">Vợ muốn ai đi cùng?</h3><p class="section-subtitle" data-t="friendHelp">Chọn một người bạn nhỏ vợ thích nhé.</p>
+      <div class="companions">
+        <button class="companion" type="button" data-companion="cat" aria-pressed="false"><div class="companion-art"><svg fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M24 46L20 18L41 31Q50 26 60 31L81 18L77 46Q85 57 80 71Q74 87 50 88Q26 87 20 71Q15 57 24 46Z" fill="#56516d" stroke="#4e485d" stroke-width="2"></path><path d="M27 27L29 42L39 34Z" fill="#dfb5c8"></path><path d="M73 27L71 42L61 34Z" fill="#dfb5c8"></path><path d="M35 57Q40 53 45 57M55 57Q60 53 65 57" stroke="#fffaf4" stroke-linecap="round" stroke-width="3"></path><path d="M47 67L50 70L53 67" fill="#edb8c9"></path><path d="M50 70Q45 76 40 72M50 70Q55 76 60 72" stroke="#fffaf4" stroke-linecap="round" stroke-width="2"></path><path d="M25 67L10 64M25 73L11 75M75 67L90 64M75 73L89 75" stroke="#b1a5bb" stroke-linecap="round" stroke-width="2"></path></svg></div><div class="companion-name" data-t="catName">Mèo đêm</div><div class="companion-note" data-t="catSub">Bí ẩn và đáng yêu</div></button>
+        <button class="companion" type="button" data-companion="dog" aria-pressed="false"><div class="companion-art"><svg viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><path d="M31 33Q46 25 65 37Q80 49 69 71Q60 87 45 82Q30 75 31 33Z" fill="#d6a17f"></path><path d="M25 29Q10 37 14 66Q17 79 31 68L39 41Z" fill="#ac7566"></path><path d="M66 32Q82 34 83 54Q85 70 72 73L62 43Z" fill="#a77065"></path><ellipse cx="50" cy="61" fill="#f5d8bd" rx="20" ry="18"></ellipse><ellipse cx="43" cy="51" fill="#4d4550" rx="3.5" ry="4"></ellipse><ellipse cx="64" cy="51" fill="#4d4550" rx="3.5" ry="4"></ellipse><ellipse cx="53" cy="63" fill="#58464b" rx="7" ry="5"></ellipse><path d="M53 68Q45 75 40 69M53 68Q61 75 67 69" fill="none" stroke="#805e5a" stroke-linecap="round" stroke-width="2"></path><path d="M40 78Q52 86 65 77" stroke="#c5808b" stroke-linecap="round" stroke-width="4"></path></svg></div><div class="companion-name" data-t="dogName">Cún lạp xưởng</div><div class="companion-note" data-t="dogSub">Mang đến niềm vui</div></button>
+        <button class="companion" type="button" data-companion="rabbit" aria-pressed="false"><div class="companion-art"><svg fill="none" viewbox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><ellipse cx="36" cy="31" fill="#fffcf7" rx="11" ry="29" stroke="#d8c9e0" stroke-width="2" transform="rotate(-13 36 31)"></ellipse><ellipse cx="65" cy="31" fill="#fffcf7" rx="11" ry="29" stroke="#d8c9e0" stroke-width="2" transform="rotate(13 65 31)"></ellipse><ellipse cx="36" cy="31" fill="#eecddf" rx="5" ry="21" transform="rotate(-13 36 31)"></ellipse><ellipse cx="65" cy="31" fill="#eecddf" rx="5" ry="21" transform="rotate(13 65 31)"></ellipse><ellipse cx="50" cy="65" fill="#fffdf8" rx="31" ry="28" stroke="#d8c9e0" stroke-width="2"></ellipse><circle cx="39" cy="62" fill="#5b4e64" r="3"></circle><circle cx="61" cy="62" fill="#5b4e64" r="3"></circle><path d="M47 72L50 74L53 72" fill="#d99fb9"></path><path d="M50 74v4m0 0q-6 5-11 0m11 0q6 5 11 0" stroke="#a38294" stroke-linecap="round" stroke-width="2"></path></svg></div><div class="companion-name" data-t="rabbitName">Thỏ ánh trăng</div><div class="companion-note" data-t="rabbitSub">Dịu dàng bên vợ</div></button>
+      </div>
+      <p class="game-note" id="friendMessage" aria-live="polite"></p><button type="button" class="action" id="toStars" disabled data-t="continue">Tiếp tục ✦</button>
+    </section>
+    <section class="section hidden" id="chapter2">
+      <h3 class="section-title" data-t="collectTitle">Thu thập ba ánh sao</h3><p class="section-subtitle" data-t="collectHelp">Chạm vào ba ngôi sao để mở khóa thư tình.</p>
+      <div class="garden"><div class="garden-moon"></div><div class="garden-hill"></div><button type="button" class="star" style="--x:20%;--y:34%" aria-label="Star 1">✦</button><button type="button" class="star" style="--x:52%;--y:64%" aria-label="Star 2">✧</button><button type="button" class="star" style="--x:79%;--y:33%" aria-label="Star 3">✦</button></div>
+      <div class="star-progress" id="starProgress" aria-live="polite"></div><button type="button" class="action hidden" id="toLetters" data-t="unlockLetters">Mở thư tình ✉</button>
+    </section>
+    <section class="section hidden" id="chapter3">
+      <h3 class="section-title" data-t="letterTitle">Bốn lá thư, một cuộc hẹn</h3><p class="section-subtitle" data-t="letterHelp">Chọn lá thư vợ thích, rồi giữ để mở.</p>
+      <div class="letters" id="letters"></div>
+      <div class="seal-action hidden" id="sealAction"><p class="seal-copy" id="sealCopy"></p><button type="button" class="hold" id="holdBtn" style="--fill:0"></button></div>
+    </section>
+    <section class="section hidden finished" id="finished"><div class="finished-icon">💌</div><div class="finished-name" id="finishedName"></div><p class="finished-sub" data-t="lockedNote">Ba lá thư còn lại đã được khóa lại.</p><button type="button" class="action" id="seeAgain" data-t="seeAgain">Xem lời hẹn ♡</button></section>
+  </main>
+  <footer class="footer">月夜の恋便り　♡　FOR LÒ DƠN</footer>
+</div>
+<div class="overlay" id="overlay"><div class="result" role="dialog" aria-modal="true" aria-labelledby="resultTitle"><div class="dialog-toolbar"><div class="lang-toggle" role="group" aria-label="Language｜語言"><button type="button" class="active" data-lang-switch="vi">Tiếng Việt</button><button type="button" data-lang-switch="zh">繁體中文</button></div></div><div class="result-art" id="resultArt"><span id="resultIcon">✦</span></div><div class="result-kicker" data-t="resultKicker">LỜI HẸN TUẦN SAU</div><h2 class="result-title" id="resultTitle"></h2><p class="result-description" id="resultDescription"></p><div class="result-line"></div><p class="result-love" data-t="loveLine">Vợ yêu à, địa điểm có thể là một bất ngờ, nhưng người chồng muốn đi cùng chỉ có vợ Lò Dơn thôi.</p><div class="result-sign">Chồng ♡ Lò Dơn</div><button type="button" class="result-close" id="closeResult" data-t="close">Giữ lại lời hẹn</button></div></div>
+<script>
+(()=>{'use strict';
+const $=id=>document.getElementById(id);
+const translations={
+ vi:{heroTitle:'Một cuộc hẹn dưới ánh trăng',heroCopy:'Chồng đã giấu một nơi hẹn hò cho tuần sau. Vợ muốn tự tay mở ra không?',nextWeekLabel:'Tuần sau',adventure:'CÂU CHUYỆN NHỎ CỦA CHÚNG MÌNH',restart:'↻ Chơi lại',step1:'Bạn đồng hành',step2:'Ánh sao',step3:'Thư tình',chapter1:'01 · Bạn đồng hành',chapter2:'02 · Ánh sao bí mật',chapter3:'03 · Lá thư định mệnh',chapterDone:'Cuộc hẹn đã được chọn ♡',chooseFriend:'Vợ muốn ai đi cùng?',friendHelp:'Chọn một người bạn nhỏ mà vợ thích nhé.',catName:'Mèo đêm',catSub:'Bí ẩn và đáng yêu',dogName:'Cún lạp xưởng',dogSub:'Mang đến niềm vui',rabbitName:'Thỏ ánh trăng',rabbitSub:'Dịu dàng bên vợ',friendDefault:'Vợ thích ai nhất nào?',catMessage:'Mèo đêm sẽ giữ bí mật cùng vợ.',dogMessage:'Cún lạp xưởng sẽ mang niềm vui đến cho vợ.',rabbitMessage:'Thỏ ánh trăng sẽ ở bên vợ thật dịu dàng.',continue:'Tiếp tục ✦',collectTitle:'Thu thập ba ánh sao',collectHelp:'Chạm vào ba ngôi sao để mở khóa thư tình.',starProgress:n=>`Đã nhặt ${n}/3 ngôi sao`,starsDone:'Đủ ba ngôi sao rồi!',unlockLetters:'Mở thư tình ✉',letterTitle:'Bốn lá thư, một cuộc hẹn',letterHelp:'Chọn lá thư vợ thích, rồi giữ để mở.',secret:'Bí mật',letterSelected:n=>`Lá thư số ${n} đang đợi vợ.`,hold:'Giữ để mở ♡',holding:n=>`Đang mở ${n}%`,opened:'Đã mở ♡',lockedNote:'Ba lá thư còn lại đã được khóa lại.',seeAgain:'Xem lời hẹn ♡',resultKicker:'LỜI HẸN TUẦN SAU',loveLine:'Vợ yêu à, địa điểm có thể là một bất ngờ, nhưng người chồng muốn đi cùng chỉ có vợ Lò Dơn thôi.',close:'Giữ lại lời hẹn',starsLabel:n=>`Ngôi sao ${n}`,letterLabel:n=>`Lá thư ${n}`,placeNames:['Làng Giáng sinh Calligraphy Greenway','Carton King','Điểm ngắm hoàng hôn ở Rừng Đông Thế','Tiệm bánh ngọt chủ đề cún lạp xưởng'],placeDescriptions:['Cùng nhau đi dạo dưới ánh đèn Giáng sinh và lưu lại những tấm hình thật đẹp.','Cùng nhau khám phá thế giới giấy đầy thú vị và chụp ảnh kỷ niệm.','Cùng nhau ngắm bầu trời đổi màu lúc hoàng hôn.','Cùng nhau thưởng thức bánh ngọt trong một tiệm mang chủ đề cún lạp xưởng.']},
+ zh:{heroTitle:'月光下的約會',heroCopy:'老公藏了一個下週的約會地點，等阿單老婆親手揭曉。',nextWeekLabel:'下週',adventure:'我們的小小戀愛冒險',restart:'↻ 重新開始',step1:'夥伴',step2:'星光',step3:'情書',chapter1:'01 · 選擇夥伴',chapter2:'02 · 收集星光',chapter3:'03 · 命運情書',chapterDone:'約會地點已揭曉 ♡',chooseFriend:'想讓誰陪妳出發？',friendHelp:'選一位妳喜歡的小夥伴。',catName:'月夜貓',catSub:'神秘又可愛',dogName:'臘腸狗',dogSub:'帶來小小幸福',rabbitName:'月光兔',rabbitSub:'溫柔陪伴妳',friendDefault:'老婆最喜歡哪一位呢？',catMessage:'月夜貓會陪老婆保守小祕密。',dogMessage:'臘腸狗要把小小幸福送給老婆。',rabbitMessage:'月光兔會溫柔地陪著老婆。',continue:'繼續冒險 ✦',collectTitle:'收集三顆心動星光',collectHelp:'點亮三顆星星，就能解鎖神祕情書。',starProgress:n=>`已收集 ${n}/3 顆星光`,starsDone:'三顆星光收集完成！',unlockLetters:'打開神祕情書 ✉',letterTitle:'四封情書，一個約定',letterHelp:'選一封喜歡的情書，長按拆封。',secret:'祕密',letterSelected:n=>`第 ${n} 封情書等妳親手拆開。`,hold:'長按拆封 ♡',holding:n=>`拆封中 ${n}%`,opened:'拆封成功 ♡',lockedNote:'其他三封情書已被鎖住。',seeAgain:'再看一次邀請函 ♡',resultKicker:'下週的約會驚喜',loveLine:'親愛的老婆，地點可以是一場驚喜，但老公想一起去的人，只有阿單老婆。',close:'收好這封約會情書',starsLabel:n=>`星光 ${n}`,letterLabel:n=>`第 ${n} 封情書`,placeNames:['勤美草悟聖誕村','紙箱王','東勢林場日落觀景台','臘腸狗甜點店'],placeDescriptions:['一起漫步在聖誕燈光下，拍下屬於我們的照片。','一起探索有趣的紙箱世界，留下開心的回憶。','一起欣賞傍晚的天空，收藏溫柔的日落。','一起到臘腸狗主題甜點店，享受甜甜的兩人時光。']}
+};
+const places=[{icon:'🎄',tone:'linear-gradient(150deg,#515b81,#b783ac 62%,#ecc7ad)'},{icon:'🎁',tone:'linear-gradient(150deg,#696f92,#b9a5a4 60%,#e9d5b5)'},{icon:'🌇',tone:'linear-gradient(150deg,#485778,#c98b9d 55%,#f2d09b)'},{icon:'🐶',tone:'linear-gradient(150deg,#77709a,#cba4bd 55%,#f1d8c4)'}];
+let lang='vi',stage=1,companion='',count=0,letterOrder=[],selected=-1,revealed=null,holdActive=false,holdStart=0,holdRaf=0;
+const holdMs=1050;
+const T=(key,...args)=>{const v=translations[lang][key];return typeof v==='function'?v(...args):v};
+function shuffle(a){const b=a.slice();for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b}
+function setLanguage(next){lang=next;document.documentElement.lang=lang==='vi'?'vi':'zh-Hant';document.documentElement.dataset.lang=lang;document.querySelectorAll('[data-lang-switch]').forEach(b=>{b.classList.toggle('active',b.dataset.langSwitch===lang);b.setAttribute('aria-pressed',String(b.dataset.langSwitch===lang))});document.querySelectorAll('[data-t]').forEach(el=>{el.textContent=T(el.dataset.t)});updateStateTexts();}
+function updateStateTexts(){
+ $('chapterHeading').textContent=revealed!==null?T('chapterDone'):T('chapter'+stage);
+ $('friendMessage').textContent=companion?T(companion+'Message'):T('friendDefault');
+ $('starProgress').textContent=count===3?T('starsDone'):T('starProgress',count);
+ $('sealCopy').textContent=selected>=0?T('letterSelected',selected+1):'';
+ if(!holdActive)$('holdBtn').textContent=revealed!==null?T('opened'):T('hold');
+ [...$('letters').children].forEach((el,i)=>{el.querySelector('.letter-caption').textContent=T('secret')+' '+String(i+1).padStart(2,'0');el.setAttribute('aria-label',T('letterLabel',i+1))});
+ document.querySelectorAll('.star').forEach((b,i)=>b.setAttribute('aria-label',T('starsLabel',i+1)));
+ document.querySelectorAll('.companion').forEach(b=>b.setAttribute('aria-label',T(b.dataset.companion+'Name')));
+ if(revealed!==null){$('finishedName').textContent=T('placeNames')[revealed];$('resultTitle').textContent=T('placeNames')[revealed];$('resultDescription').textContent=T('placeDescriptions')[revealed]}
+}
+function nextWeek(){const fmt=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'});const parts=Object.fromEntries(fmt.formatToParts(new Date()).filter(x=>x.type!=='literal').map(x=>[x.type,+x.value]));const d=new Date(Date.UTC(parts.year,parts.month-1,parts.day));const monday=(d.getUTCDay()+6)%7;d.setUTCDate(d.getUTCDate()+7-monday);const e=new Date(d);e.setUTCDate(e.getUTCDate()+6);const md=x=>String(x.getUTCMonth()+1).padStart(2,'0')+'.'+String(x.getUTCDate()).padStart(2,'0');$('nextWeek').textContent=md(d)+' — '+md(e)}
+function petals(){for(let i=0;i<10;i++){const el=document.createElement('span');el.className='petal';el.style.setProperty('--left',Math.floor(Math.random()*100)+'%');el.style.setProperty('--dur',(15+Math.random()*8)+'s');el.style.setProperty('--delay',(-Math.random()*22)+'s');$('petals').append(el)}}
+function go(n){stage=n;for(let i=1;i<=3;i++){$('chapter'+i).classList.toggle('hidden',i!==n);const s=document.querySelector(`.step[data-step="${i}"]`);s.classList.toggle('active',i===n);s.classList.toggle('done',i<n)}$('finished').classList.add('hidden');updateStateTexts();$('mainCard').scrollIntoView({behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
+function letters(){letterOrder=shuffle([0,1,2,3]);$('letters').replaceChildren();for(let i=0;i<4;i++){const b=document.createElement('button');b.type='button';b.className='letter';b.innerHTML=`<span class="letter-caption"></span><div class="envelope"><div class="env-back"></div><div class="flap"></div><div class="env-front"></div><div class="seal">♡</div></div><div class="chain-wrap" aria-hidden="true"><div class="chain one"></div><div class="chain two"></div><span class="lock">🔒</span></div>`;b.addEventListener('click',()=>pickLetter(i));$('letters').append(b)}updateStateTexts()}
+function pickLetter(i){if(revealed!==null)return;selected=i;[...$('letters').children].forEach((b,j)=>b.classList.toggle('selected',i===j));$('sealAction').classList.remove('hidden');cancelHold();updateStateTexts();$('sealAction').scrollIntoView({behavior:'smooth',block:'nearest'})}
+function cancelHold(){holdActive=false;cancelAnimationFrame(holdRaf);$('holdBtn').style.setProperty('--fill',0);updateStateTexts()}
+function beginHold(e){if(revealed!==null||selected<0||holdActive)return;if(e&&e.cancelable)e.preventDefault();holdActive=true;holdStart=performance.now();holdRaf=requestAnimationFrame(tick)}
+function tick(now){if(!holdActive)return;const pct=Math.min(100,100*(now-holdStart)/holdMs);$('holdBtn').style.setProperty('--fill',pct);$('holdBtn').textContent=T('holding',Math.round(pct));if(pct>=100){holdActive=false;reveal();return}holdRaf=requestAnimationFrame(tick)}
+function reveal(){if(revealed!==null||selected<0)return;revealed=letterOrder[selected];[...$('letters').children].forEach((b,i)=>{b.disabled=true;b.classList.add(i===selected?'open':'locked')});$('holdBtn').classList.add('complete');$('resultIcon').textContent=places[revealed].icon;$('resultArt').style.background=places[revealed].tone;$('finished').classList.remove('hidden');updateStateTexts();$('overlay').classList.add('visible');document.body.style.overflow='hidden';$('closeResult').focus()}
+function hideResult(){$('overlay').classList.remove('visible');document.body.style.overflow='';$('seeAgain').focus()}
+function reset(){cancelAnimationFrame(holdRaf);holdActive=false;stage=1;companion='';count=0;selected=-1;revealed=null;document.body.style.overflow='';$('overlay').classList.remove('visible');$('toStars').disabled=true;$('toLetters').classList.add('hidden');$('sealAction').classList.add('hidden');$('holdBtn').classList.remove('complete');$('holdBtn').style.setProperty('--fill',0);document.querySelectorAll('.companion').forEach(b=>{b.classList.remove('active');b.setAttribute('aria-pressed','false')});document.querySelectorAll('.star').forEach(b=>{b.disabled=false;b.classList.remove('found')});letters();goNoScroll(1)}
+function goNoScroll(n){stage=n;for(let i=1;i<=3;i++){$('chapter'+i).classList.toggle('hidden',i!==n);const s=document.querySelector(`.step[data-step="${i}"]`);s.classList.toggle('active',i===n);s.classList.toggle('done',i<n)}$('finished').classList.add('hidden');updateStateTexts()}
+document.querySelectorAll('[data-lang-switch]').forEach(b=>b.addEventListener('click',()=>setLanguage(b.dataset.langSwitch)));
+document.querySelectorAll('.companion').forEach(b=>b.addEventListener('click',()=>{companion=b.dataset.companion;document.querySelectorAll('.companion').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});$('toStars').disabled=false;updateStateTexts()}));
+$('toStars').addEventListener('click',()=>{if(companion)go(2)});
+document.querySelectorAll('.star').forEach(b=>b.addEventListener('click',()=>{if(stage!==2||b.disabled)return;b.disabled=true;b.classList.add('found');count++;if(count===3)$('toLetters').classList.remove('hidden');updateStateTexts()}));
+$('toLetters').addEventListener('click',()=>{if(count===3)go(3)});
+const hold=$('holdBtn');hold.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button!==0)return;try{hold.setPointerCapture(e.pointerId)}catch(_){}beginHold(e)});hold.addEventListener('pointerup',cancelHold);hold.addEventListener('pointercancel',cancelHold);hold.addEventListener('lostpointercapture',cancelHold);hold.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!e.repeat){e.preventDefault();beginHold(e)}});hold.addEventListener('keyup',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cancelHold()}});hold.addEventListener('contextmenu',e=>e.preventDefault());
+$('reset').addEventListener('click',reset);$('closeResult').addEventListener('click',hideResult);$('seeAgain').addEventListener('click',()=>{$('overlay').classList.add('visible');document.body.style.overflow='hidden';$('closeResult').focus()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('overlay').classList.contains('visible'))hideResult()});
+nextWeek();petals();reset();setLanguage('vi');
+})();
+</script>
+</body>
+</html>
